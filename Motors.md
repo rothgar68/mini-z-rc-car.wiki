@@ -15,8 +15,9 @@ Diameter: 20mm
 Width Across Flats: 15.1mm
 Shaft Length: 8.1mm
 Shaft Diameter: 2mm
-Latest motors to try: Found Here Technical Parameters:
+Latest motors to try: Found Here 
 
+Technical Parameters:
 Rated Voltage: 3V-12V DC
 Rated Speed:9000 -25000 RPM (3V-12V)
 Color:Silver+Red;
