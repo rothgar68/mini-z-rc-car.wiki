@@ -1,5 +1,7 @@
 Welcome to the mini-z-rc-car wiki!
 
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/rc-car-01.jpg)
+
 **Motors**
 
 Motors have been a big issue. The original motor specs are:
