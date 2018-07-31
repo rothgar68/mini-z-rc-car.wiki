@@ -47,3 +47,6 @@ https://www.amazon.com/EUDAX-Rectangular-Electric-24000RPM-Electronic/dp/B077WWS
 Tires: $3.80
 
 https://www.banggood.com/Austar-MINI-RC-128-RC-Car-Spare-Parts-4Pcs-Tyre-6803-p-1008924.html?rmmds=myorder&cur_warehouse=CN
+
+Axle bearings: $0.66 (#6338K561 - for 1/8" shaft, 1/4" housing, 1/4" length, 5/16" flange OD, 1/16" flange thickness)
+https://www.mcmaster.com/#bushings/=1dybuh9
