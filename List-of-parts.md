@@ -24,7 +24,11 @@ Motor: $1.52 (These motors cannot handle the voltage and heat up and melt. I'm l
 
 https://www.banggood.com/Miniature-Small-Electric-Motor-Brushed-20MM-3V-DC-For-Smart-Robot-p-1017125.html?rmmds=myorder&cur_warehouse=CN
 
-Gears: $3.60
+Motor: $10.99 (for 10, DC 130, 3-12v, these work way better and will be the initial starting motor for the kits)
+
+https://www.amazon.com/gp/product/B078MR3H45/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1
+
+Gears: $3.60 (I've got 9 tooth pinion and 50 tooth axle gears on order, will be included)
 
 https://www.banggood.com/64-Type-Plastic-Crown-Gear-Single-Double-Reduction-Gear-Worm-Gear-p-961916.html?rmmds=myorder&cur_warehouse=CN
 
