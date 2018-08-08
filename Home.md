@@ -6,7 +6,7 @@ Wheelbase is 103mm and chassis/body is around 75mm wide.
 
 I'll be putting together track boundaries for track layouts.
 
-I'll announce a meetup when there are enough main parts available to put together kits. Radios and batteries are up to you, but I'll get you started with all the rest.
+I'll announce a meetup when there are enough main parts available to put together kits. Radios and batteries are up to you (or a possible group buy), but I'll get you started with all the rest.
 
 **Parts kit Updates:**
 * motor - yes
