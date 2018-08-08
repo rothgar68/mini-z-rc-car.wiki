@@ -9,15 +9,27 @@ I'll be putting together track boundaries for track layouts.
 I'll announce a meetup when there are enough main parts available to put together kits. Radios and batteries are up to you, but I'll get you started with all the rest.
 
 Parts kit Updates:
+
 motor - yes
+
+motor heatsink - waiting
+
 connector - yes
+
 pinion gear - yes
+
 axle gear - yes
+
 axle bushings - yes
+
 axle - waiting
+
 steering servo - waiting
+
 tires - yes
+
 assorted m3 and m2 nuts and bolts - yes
+
 
 
 **Updated Chassis with more compact steering. Battery pack can be centered.**
