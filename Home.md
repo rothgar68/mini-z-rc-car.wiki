@@ -20,7 +20,8 @@ I'll announce a meetup when there are enough main parts available to put togethe
 * tires - yes
 * assorted m3 and m2 nuts and bolts - yes
 
-
+**Updated Chassis with less slop in the  steering. Battery pack can still be a bit centered.**
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-car-04.jpg)
 
 **Updated Chassis with more compact steering. Battery pack can be centered.**
 ![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-car-02.jpg)
