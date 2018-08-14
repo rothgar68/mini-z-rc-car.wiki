@@ -2,7 +2,7 @@ Welcome to the mini-z-rc-car wiki!
 
 Let's race! Here's all the work I've done to put together a small rc car, suitable for racing indoors, in confined spaces.
 
-Wheelbase is 103mm and chassis/body is around 75mm wide.
+Wheelbase is 103mm and chassis/body is around 75mm wide. The axles I sourced are 80mm, so the rear wheels may stick out a little more.. I'll fix the wheel model to add 2mm or just add some more spacers.
 
 I'll be putting together track boundaries for track layouts.
 
@@ -15,8 +15,8 @@ I'll announce a meetup when there are enough main parts available to put togethe
 * pinion gear - yes
 * axle gear - yes
 * axle bushings - yes
-* axle - waiting
-* steering servo - waiting
+* axle - yes
+* steering servo - yes
 * tires - yes
 * assorted m3 and m2 nuts and bolts - yes
 
