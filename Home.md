@@ -20,6 +20,9 @@ I'll announce a meetup when there are enough main parts available to put togethe
 * tires - yes
 * assorted m3 and m2 nuts and bolts - yes
 
+**Bodywork done and mounted to a chassis. New front bumper and body clips addded**
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-car-08.jpg)
+
 **Updated Chassis with less slop in the  steering.**
 ![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-car-04.jpg)
 
