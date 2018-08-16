@@ -1,22 +1,6 @@
 **Motors**
 
-Motors have been a big issue. The original motor specs are:
-[Found here](https://www.banggood.com/Miniature-Small-Electric-Motor-Brushed-20MM-3V-DC-For-Smart-Robot-p-1017125.html?rmmds=myorder&cur_warehouse=CN)
-- Model: Electric Motor #MR01
-- Rated Voltage: 3V DC
-- Operating Range: 1.5 to 4.5 DC
-- No Load Current: 0.28A Max.
-- No Load Speed: 16600rpm
-- Rated Load: 8.0 g.cm
-- Rated Load Current: 1.07A Max.
-- Rated Load Speed: 13100rpm
-- Length Excluding Shaft: 25mm
-- Diameter: 20mm
-- Width Across Flats: 15.1mm
-- Shaft Length: 8.1mm
-- Shaft Diameter: 2mm
-
-Latest motors to try:
+Latest motor:
 [Found Here](https://www.amazon.com/gp/product/B078MR3H45/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
 Technical Parameters: 
 - Rated Voltage: 3V-12V DC
