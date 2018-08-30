@@ -10,7 +10,7 @@ I'll announce a meetup when there are enough main parts available to put togethe
 
 **Parts kit Updates:**
 * motor - yes
-* motor heatsink - waiting
+* motor heatsink - yes
 * connector - yes
 * pinion gear - yes
 * axle gear - yes
