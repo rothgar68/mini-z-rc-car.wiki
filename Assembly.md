@@ -25,6 +25,7 @@ wire cutters/strippers
 ![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-07.jpg)
 
 ![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-08.jpg)
+I used an 8mm spacer on the gear side and the 11mm spacer on the other side.
 
 ![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-09.jpg)
 
