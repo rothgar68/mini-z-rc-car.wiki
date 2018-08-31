@@ -3,12 +3,15 @@ Print out the parts for the car. You can do them separately or print the full pl
 ![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-car-11.jpg)
 
 You will need:
-M3 8mm, 10mm, 12mm screws
-M3 nuts, nylock nuts
-M3 flat wasters
-3mm (1/8") drill bit and bit vise or drill
-soldering iron
-wire cutters/strippers
+* M3 8mm, 10mm, 15mm screws
+* M3 nuts, nylock nuts
+* M3 flat wasters
+* 3/32" drill bit and bit vise or drill
+* round needle file
+* soldering iron
+* wire cutters/strippers
+
+The new axles are slightly under 1/8" so don't drill them out with a 1/8" bit. I ended up drilling out with a 3/32" bit and then using a round needle file to make the hole large enough for a good friction fit for the rear axle components.
 
 ![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-01.jpg)
 
