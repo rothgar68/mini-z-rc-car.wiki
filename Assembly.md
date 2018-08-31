@@ -10,4 +10,40 @@ M3 flat wasters
 soldering iron
 wire cutters/strippers
 
-Stay tuned!
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-01.jpg)
+
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-02.jpg)
+
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-03.jpg)
+
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-04.jpg)
+
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-05.jpg)
+
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-06.jpg)
+
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-07.jpg)
+
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-08.jpg)
+
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-09.jpg)
+
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-10.jpg)
+
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-11.jpg)
+
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-12.jpg)
+
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-13.jpg)
+
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-14.jpg)
+
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-15.jpg)
+
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-16.jpg)
+
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-17.jpg)
+
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-18.jpg)
+
+![](https://github.com/rothgar68/mini-z-rc-car/blob/master/images/rc-build-19.jpg)
