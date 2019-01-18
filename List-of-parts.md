@@ -20,10 +20,6 @@ ESC: $6.85 (alternate)
 
 https://www.banggood.com/10A-ESC-Brushed-Speed-Controller-For-RC-Car-And-Boat-p-908719.html?rmmds=cart_middle_products&cur_warehouse=CN
 
-Motor: $1.52 (These motors cannot handle the voltage and heat up and melt. I'm looking for a better motor)
-
-https://www.banggood.com/Miniature-Small-Electric-Motor-Brushed-20MM-3V-DC-For-Smart-Robot-p-1017125.html?rmmds=myorder&cur_warehouse=CN
-
 Motor: $10.99 (for 10, DC 130, 3-12v, these work way better and will be the initial starting motor for the kits)
 
 https://www.amazon.com/gp/product/B078MR3H45/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1
@@ -47,10 +43,6 @@ https://www.amazon.com/J-Deal%C2%AE-Micro-Helicopter-Airplane-Controls/dp/B00X7C
 Amazon Motors and gears:
 
 https://www.amazon.com/EUDAX-Rectangular-Electric-24000RPM-Electronic/dp/B077WWS63B/ref=sr_1_3?ie=UTF8&qid=1531851082&sr=8-3&keywords=3v+dc+motor&dpID=51n3yjbuzSL&preST=_SY300_QL70_&dpSrc=srch
-
-Tires: $3.80
-
-https://www.banggood.com/Austar-MINI-RC-128-RC-Car-Spare-Parts-4Pcs-Tyre-6803-p-1008924.html?rmmds=myorder&cur_warehouse=CN
 
 Axle bearings: $0.66 (#6338K561 - for 1/8" shaft, 1/4" OD, 1/4" length, 5/16" flange OD, 1/16" flange thickness)
 
